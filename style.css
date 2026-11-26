@@ -219,37 +219,6 @@ p{
     font-family:'Times New Roman', Times, serif;
     font-weight: 200;
 }
-.feature-grid{
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px,1fr));
-    gap: 1.75rem;
-    padding: 0 1.5rem;
-}
-.feature-card{
-    background: rgba(255, 255, 255, 0.06);
-    backdrop-filter: blur(12px);
-    border: 1px solid rgba(255, 255, 255, 0.12);
-    border-radius: 20px;
-    padding: 2rem;
-    gap: 1rem;
-    transition: all 0.3s ease, transform 0.3s ease;
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    text-align: left;
-    cursor: pointer;
-}
-.feature-card:hover{
-    transform: translateY(-5px);
-    background: rgb(71, 70, 70);
-    border-color: rgba(255, 255, 255, 0.2);
-}
-.icon{
-    border: 240px;
-    border-radius: 12px;
-    background: rgba(255, 255, 255, 0.1);
-    padding: 0.75rem;
-}
 .footer{
     background: rgba(255, 255, 255, 0.06);
     backdrop-filter: blur(12px);
